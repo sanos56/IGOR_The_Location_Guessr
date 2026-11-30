@@ -1,0 +1,33 @@
+{
+  "s2_level": 12,
+  "source": "F:\\fff\\dataset_splits.csv",
+  "output": "F:\\fff\\dataset_s2_level12.csv",
+  "train_cell_count": 13547,
+  "total_samples": 19611,
+  "splits": {
+    "train": {
+      "samples": 13729,
+      "unique_s2_cells": 13547,
+      "known_training_cells": 13729,
+      "unknown_training_cells": 0,
+      "unknown_training_cell_ratio": 0.0,
+      "unique_unknown_training_cells": 0
+    },
+    "validation": {
+      "samples": 2940,
+      "unique_s2_cells": 2908,
+      "known_training_cells": 0,
+      "unknown_training_cells": 2940,
+      "unknown_training_cell_ratio": 1.0,
+      "unique_unknown_training_cells": 2908
+    },
+    "test": {
+      "samples": 2942,
+      "unique_s2_cells": 2902,
+      "known_training_cells": 0,
+      "unknown_training_cells": 2942,
+      "unknown_training_cell_ratio": 1.0,
+      "unique_unknown_training_cells": 2902
+    }
+  }
+}

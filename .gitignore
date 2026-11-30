@@ -1,0 +1,42 @@
+# Project datasets
+dataset_V2/
+dataset_V2_224/
+dataset_V3/
+dataset_V3_urban/
+output_pairs/
+vali-data/
+
+# Data archives and common data formats
+*.csv
+*.tsv
+*.parquet
+*.hdf5
+*.h5
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Model weights, checkpoints, and logs
+checkpoints/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Python / environments / OS clutter
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+
+EXTRA_PATH_TO_IGNORE

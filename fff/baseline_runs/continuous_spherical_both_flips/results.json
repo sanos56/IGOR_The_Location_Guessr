@@ -1,0 +1,135 @@
+{
+  "mode": "continuous",
+  "input_size": 224,
+  "continuous_target_representation": "unit_sphere_xyz",
+  "continuous_loss": "squared_chord_distance",
+  "flip_mode": 3,
+  "checkpoint": null,
+  "seed": 42,
+  "device": "privateuseone:0",
+  "epochs": 10,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "optimizer": "sgd",
+  "scheduler": "cosine",
+  "weight_decay": 0.0001,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.021102365340191876,
+      "validation": {
+        "mean_error_km": 770.6411743164062,
+        "median_error_km": 705.4244384765625,
+        "accuracy_25km": 0.0014903129657228018,
+        "accuracy_200km": 0.05849478390461997,
+        "accuracy_1000km": 0.7346710666382797
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.018118656577707802,
+      "validation": {
+        "mean_error_km": 734.6076049804688,
+        "median_error_km": 665.7630615234375,
+        "accuracy_25km": 0.0013838620395997445,
+        "accuracy_200km": 0.0663721524377262,
+        "accuracy_1000km": 0.7643708750266127
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.017010883139839908,
+      "validation": {
+        "mean_error_km": 715.2301635742188,
+        "median_error_km": 642.5612182617188,
+        "accuracy_25km": 0.0013838620395997445,
+        "accuracy_200km": 0.06908665105386416,
+        "accuracy_1000km": 0.7799659357036406
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.016272367024518022,
+      "validation": {
+        "mean_error_km": 702.2183227539062,
+        "median_error_km": 628.8726196289062,
+        "accuracy_25km": 0.001011283798169044,
+        "accuracy_200km": 0.07483500106450926,
+        "accuracy_1000km": 0.7893868426655312
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.015756631550488336,
+      "validation": {
+        "mean_error_km": 693.4497680664062,
+        "median_error_km": 618.1712036132812,
+        "accuracy_25km": 0.001011283798169044,
+        "accuracy_200km": 0.07462209921226315,
+        "accuracy_1000km": 0.7973706621247605
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.015361264206205621,
+      "validation": {
+        "mean_error_km": 687.7539672851562,
+        "median_error_km": 613.5071411132812,
+        "accuracy_25km": 0.0013838620395997445,
+        "accuracy_200km": 0.07824143070044709,
+        "accuracy_1000km": 0.8010964445390675
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.015041517510729603,
+      "validation": {
+        "mean_error_km": 682.4306030273438,
+        "median_error_km": 605.4901123046875,
+        "accuracy_25km": 0.0013838620395997445,
+        "accuracy_200km": 0.07962529274004684,
+        "accuracy_1000km": 0.8030125612092825
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.014871614604357292,
+      "validation": {
+        "mean_error_km": 679.3402709960938,
+        "median_error_km": 603.4544677734375,
+        "accuracy_25km": 0.0007983819459229295,
+        "accuracy_200km": 0.0795720672769853,
+        "accuracy_1000km": 0.8078028528848201
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.014744903592700174,
+      "validation": {
+        "mean_error_km": 678.5380859375,
+        "median_error_km": 602.6214599609375,
+        "accuracy_25km": 0.0009048328720459868,
+        "accuracy_200km": 0.08053012561209283,
+        "accuracy_1000km": 0.8078560783478816
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.014706654342463417,
+      "validation": {
+        "mean_error_km": 681.2221069335938,
+        "median_error_km": 605.3536376953125,
+        "accuracy_25km": 0.0013306365765382159,
+        "accuracy_200km": 0.07765595060677027,
+        "accuracy_1000km": 0.8050351288056206
+      }
+    }
+  ],
+  "test": {
+    "mean_error_km": 682.0699462890625,
+    "median_error_km": 607.3570556640625,
+    "accuracy_25km": 0.0014002585092632487,
+    "accuracy_200km": 0.0781451960361913,
+    "accuracy_1000km": 0.8047716501507971
+  }
+}

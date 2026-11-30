@@ -1,0 +1,77 @@
+{
+  "mode": "continuous",
+  "input_size": 224,
+  "checkpoint": null,
+  "seed": 42,
+  "device": "privateuseone:0",
+  "epochs": 5,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "optimizer": "sgd",
+  "scheduler": "cosine",
+  "weight_decay": 0.0001,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.03417594043048183,
+      "validation": {
+        "mean_error_km": 1020.85546875,
+        "median_error_km": 957.197265625,
+        "accuracy_25km": 0.00010645092612305727,
+        "accuracy_200km": 0.03081754311262508,
+        "accuracy_1000km": 0.5323078560783479
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.027711997482913836,
+      "validation": {
+        "mean_error_km": 835.726318359375,
+        "median_error_km": 778.7854614257812,
+        "accuracy_25km": 0.0005322546306152864,
+        "accuracy_200km": 0.04327230146902278,
+        "accuracy_1000km": 0.6820843091334895
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.024878836177158282,
+      "validation": {
+        "mean_error_km": 786.8467407226562,
+        "median_error_km": 715.0585327148438,
+        "accuracy_25km": 0.0005322546306152864,
+        "accuracy_200km": 0.05434319778582074,
+        "accuracy_1000km": 0.7244517777304662
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.022740710016059623,
+      "validation": {
+        "mean_error_km": 740.6267700195312,
+        "median_error_km": 674.7169189453125,
+        "accuracy_25km": 0.001011283798169044,
+        "accuracy_200km": 0.06509474132424953,
+        "accuracy_1000km": 0.7602725143708751
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0214147977308285,
+      "validation": {
+        "mean_error_km": 730.4863891601562,
+        "median_error_km": 657.5493774414062,
+        "accuracy_25km": 0.0012774111134766872,
+        "accuracy_200km": 0.06754311262507984,
+        "accuracy_1000km": 0.7671385991058122
+      }
+    }
+  ],
+  "test": {
+    "mean_error_km": 730.809326171875,
+    "median_error_km": 657.5775146484375,
+    "accuracy_25km": 0.0015618267987936234,
+    "accuracy_200km": 0.06591986212839293,
+    "accuracy_1000km": 0.7679879362343818
+  }
+}

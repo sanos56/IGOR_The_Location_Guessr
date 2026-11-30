@@ -1,0 +1,17 @@
+{
+  "countryCodes": [
+    "europe"
+  ],
+  "distributionStrategy": {
+    "key": "FixedCountByMaxMinDistance",
+    "locationCountGoal": 25000,
+    "minMinDistance": 200,
+    "countryDistributionFromMap": "acw"
+  },
+  "output": {
+    "countryHeadingExpressions": {
+      "lefthandtraffic": "DrivingDirectionAngle + 270",
+      "righthandtraffic": "DrivingDirectionAngle + 90"
+    }
+  }
+}

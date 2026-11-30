@@ -1,0 +1,43 @@
+{
+  "s2_level": 8,
+  "location_source": "F:\\fff\\dataset_V2_locations_splits.csv",
+  "location_output": "F:\\fff\\dataset_V2_locations_s2_level8.csv",
+  "image_output": "F:\\fff\\dataset_V2_image_s2_level8.csv",
+  "total_locations": 31088,
+  "total_images": 124352,
+  "train_cell_count": 3449,
+  "splits": {
+    "train": {
+      "locations": 21749,
+      "unique_s2_cells": 3449,
+      "known_training_cells": 21749,
+      "unknown_training_cells": 0,
+      "unknown_training_cell_ratio": 0.0,
+      "unique_unknown_training_cells": 0
+    },
+    "validation": {
+      "locations": 4697,
+      "unique_s2_cells": 1122,
+      "known_training_cells": 1763,
+      "unknown_training_cells": 2934,
+      "unknown_training_cell_ratio": 0.6246540344901,
+      "unique_unknown_training_cells": 637
+    },
+    "test": {
+      "locations": 4642,
+      "unique_s2_cells": 1153,
+      "known_training_cells": 1695,
+      "unknown_training_cells": 2947,
+      "unknown_training_cell_ratio": 0.6348556656613529,
+      "unique_unknown_training_cells": 662
+    },
+    "training_support": {
+      "classes": 3449,
+      "median_locations_per_class": 5.0,
+      "mean_locations_per_class": 6.305885763989562,
+      "singleton_classes": 417,
+      "singleton_class_ratio": 0.1209046100318933,
+      "maximum_locations_per_class": 25
+    }
+  }
+}

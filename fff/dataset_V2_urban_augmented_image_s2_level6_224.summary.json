@@ -1,0 +1,12 @@
+{
+  "source_manifest": "F:\\IGOR\\fff\\dataset_V2_urban_augmented_image_s2_level6.csv",
+  "output_manifest": "F:\\IGOR\\fff\\dataset_V2_urban_augmented_image_s2_level6_224.csv",
+  "cache_dir": "F:\\IGOR\\fff\\dataset_V2_224",
+  "unique_source_images": 206432,
+  "manifest_rows": 206432,
+  "status_counts": {
+    "created": 0,
+    "cached": 206432,
+    "error": 0
+  }
+}

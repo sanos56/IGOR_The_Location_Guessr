@@ -1,0 +1,251 @@
+{
+  "mode": "s2",
+  "input_size": 224,
+  "checkpoint": null,
+  "seed": 42,
+  "device": "privateuseone:0",
+  "epochs": 5,
+  "batch_size": 16,
+  "learning_rate": 0.01,
+  "optimizer": "sgd",
+  "scheduler": "none",
+  "weight_decay": 0.0001,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.097266724051659,
+      "validation": {
+        "overall_accuracy": 0.016233766233766232,
+        "known_accuracy": 0.01696329254727475,
+        "known_locations": 17980,
+        "unknown_locations": 808,
+        "spatial": {
+          "top1": {
+            "mean_error_km": 942.6967409609016,
+            "median_error_km": 747.2798397096508,
+            "accuracy_25km": 0.0007983819459229295,
+            "accuracy_200km": 0.10895252288694912,
+            "accuracy_1000km": 0.6257185437513306
+          },
+          "top8_unweighted": {
+            "mean_error_km": 814.819737890603,
+            "median_error_km": 670.0584874321257,
+            "accuracy_25km": 0.001596763891845859,
+            "accuracy_200km": 0.08340430061741537,
+            "accuracy_1000km": 0.6877262082180114
+          },
+          "top8_weighted": {
+            "mean_error_km": 816.6810905782745,
+            "median_error_km": 660.0626697257379,
+            "accuracy_25km": 0.0016499893549073877,
+            "accuracy_200km": 0.08941877794336811,
+            "accuracy_1000km": 0.6847988077496274
+          },
+          "top8_inverse": {
+            "mean_error_km": 940.6874377360589,
+            "median_error_km": 745.1160397336155,
+            "accuracy_25km": 0.0006919310197998723,
+            "accuracy_200km": 0.10889929742388758,
+            "accuracy_1000km": 0.6260378965296998
+          }
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.4501845418867,
+      "validation": {
+        "overall_accuracy": 0.019374068554396422,
+        "known_accuracy": 0.020244716351501667,
+        "known_locations": 17980,
+        "unknown_locations": 808,
+        "spatial": {
+          "top1": {
+            "mean_error_km": 839.2477172068253,
+            "median_error_km": 625.287826927338,
+            "accuracy_25km": 0.0024483713008303172,
+            "accuracy_200km": 0.1299233553331914,
+            "accuracy_1000km": 0.6686714924419842
+          },
+          "top8_unweighted": {
+            "mean_error_km": 719.5205183132308,
+            "median_error_km": 573.5726811432769,
+            "accuracy_25km": 0.0019693421332765597,
+            "accuracy_200km": 0.1144879710453481,
+            "accuracy_1000km": 0.7494677453693848
+          },
+          "top8_weighted": {
+            "mean_error_km": 728.1762619219195,
+            "median_error_km": 571.8222232654654,
+            "accuracy_25km": 0.0024483713008303172,
+            "accuracy_200km": 0.1238024270811156,
+            "accuracy_1000km": 0.7395678092399404
+          },
+          "top8_inverse": {
+            "mean_error_km": 837.3495754991845,
+            "median_error_km": 622.9604152887789,
+            "accuracy_25km": 0.0026080476900149033,
+            "accuracy_200km": 0.13093463913136044,
+            "accuracy_1000km": 0.6687779433681073
+          }
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.145280124861715,
+      "validation": {
+        "overall_accuracy": 0.031509474132424956,
+        "known_accuracy": 0.03292547274749722,
+        "known_locations": 17980,
+        "unknown_locations": 808,
+        "spatial": {
+          "top1": {
+            "mean_error_km": 717.6737943945295,
+            "median_error_km": 518.11867744595,
+            "accuracy_25km": 0.002820949542261018,
+            "accuracy_200km": 0.1944326165637641,
+            "accuracy_1000km": 0.7370662124760485
+          },
+          "top8_unweighted": {
+            "mean_error_km": 626.730717755962,
+            "median_error_km": 481.1311483442192,
+            "accuracy_25km": 0.0019693421332765597,
+            "accuracy_200km": 0.1518522461145412,
+            "accuracy_1000km": 0.8071109218650202
+          },
+          "top8_weighted": {
+            "mean_error_km": 625.7953059794586,
+            "median_error_km": 467.4335951990523,
+            "accuracy_25km": 0.0033532041728763042,
+            "accuracy_200km": 0.16515861187992337,
+            "accuracy_1000km": 0.8051415797317437
+          },
+          "top8_inverse": {
+            "mean_error_km": 715.7260350786675,
+            "median_error_km": 516.2708612161646,
+            "accuracy_25km": 0.002767724079199489,
+            "accuracy_200km": 0.19586970406642537,
+            "accuracy_1000km": 0.7381839472003406
+          }
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.9013581585514667,
+      "validation": {
+        "overall_accuracy": 0.04178198850329998,
+        "known_accuracy": 0.043659621802002224,
+        "known_locations": 17980,
+        "unknown_locations": 808,
+        "spatial": {
+          "top1": {
+            "mean_error_km": 699.3203557364536,
+            "median_error_km": 499.3065652163384,
+            "accuracy_25km": 0.003991909729614647,
+            "accuracy_200km": 0.2126357249308069,
+            "accuracy_1000km": 0.7480306578667234
+          },
+          "top8_unweighted": {
+            "mean_error_km": 602.4871254939507,
+            "median_error_km": 462.6661588538801,
+            "accuracy_25km": 0.0038322333404300617,
+            "accuracy_200km": 0.16702150308707686,
+            "accuracy_1000km": 0.8247285501383862
+          },
+          "top8_weighted": {
+            "mean_error_km": 599.1277605889941,
+            "median_error_km": 447.620748776357,
+            "accuracy_25km": 0.004577389823291463,
+            "accuracy_200km": 0.19480519480519481,
+            "accuracy_1000km": 0.8214285714285714
+          },
+          "top8_inverse": {
+            "mean_error_km": 697.2558701967856,
+            "median_error_km": 497.0154812248302,
+            "accuracy_25km": 0.00431126250798382,
+            "accuracy_200km": 0.21444539067489887,
+            "accuracy_1000km": 0.7487758143495848
+          }
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.7040613931624926,
+      "validation": {
+        "overall_accuracy": 0.04779646582925271,
+        "known_accuracy": 0.04994438264738599,
+        "known_locations": 17980,
+        "unknown_locations": 808,
+        "spatial": {
+          "top1": {
+            "mean_error_km": 674.230586400697,
+            "median_error_km": 483.11406069631613,
+            "accuracy_25km": 0.005535448158398978,
+            "accuracy_200km": 0.22674047264211197,
+            "accuracy_1000km": 0.7666595699382585
+          },
+          "top8_unweighted": {
+            "mean_error_km": 590.2719775776554,
+            "median_error_km": 443.1758884622739,
+            "accuracy_25km": 0.0034064296359378327,
+            "accuracy_200km": 0.17606983180753671,
+            "accuracy_1000km": 0.8287204598680008
+          },
+          "top8_weighted": {
+            "mean_error_km": 588.2558806476408,
+            "median_error_km": 429.86594538878717,
+            "accuracy_25km": 0.004470938897168405,
+            "accuracy_200km": 0.20545028741750054,
+            "accuracy_1000km": 0.8240898445816479
+          },
+          "top8_inverse": {
+            "mean_error_km": 672.2256875767993,
+            "median_error_km": 480.59666896968224,
+            "accuracy_25km": 0.0058015754737066215,
+            "accuracy_200km": 0.22817756014477325,
+            "accuracy_1000km": 0.7674047264211199
+          }
+        }
+      }
+    }
+  ],
+  "test": {
+    "overall_accuracy": 0.04136148211977596,
+    "known_accuracy": 0.04316546762589928,
+    "known_locations": 17792,
+    "unknown_locations": 776,
+    "spatial": {
+      "top1": {
+        "mean_error_km": 682.0316394018078,
+        "median_error_km": 486.07092785690577,
+        "accuracy_25km": 0.00511632916846187,
+        "accuracy_200km": 0.2197328737613098,
+        "accuracy_1000km": 0.7588862559241706
+      },
+      "top8_unweighted": {
+        "mean_error_km": 593.8443914707574,
+        "median_error_km": 452.7765244773727,
+        "accuracy_25km": 0.0024235243429556225,
+        "accuracy_200km": 0.17147781128823783,
+        "accuracy_1000km": 0.8281990521327014
+      },
+      "top8_weighted": {
+        "mean_error_km": 593.209498965499,
+        "median_error_km": 442.79862193141025,
+        "accuracy_25km": 0.003877638948728996,
+        "accuracy_200km": 0.20233735458853944,
+        "accuracy_1000km": 0.8224903059026282
+      },
+      "top8_inverse": {
+        "mean_error_km": 680.0007055178255,
+        "median_error_km": 484.1463496697123,
+        "accuracy_25km": 0.005277897457992245,
+        "accuracy_200km": 0.22199482981473503,
+        "accuracy_1000km": 0.7596402412753124
+      }
+    }
+  }
+}

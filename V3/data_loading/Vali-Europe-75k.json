@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/slashP/Vali/main/src/Vali/Schemas/vali.schema.json",
+  "countryCodes": [
+    "europe"
+  ],
+  "distributionStrategy": {
+    "key": "FixedCountByMaxMinDistance",
+    "locationCountGoal": 75000,
+    "minMinDistance": 200,
+    "countryDistributionFromMap": "acw"
+  },
+  "output": {
+    "countryHeadingExpressions": {
+      "lefthandtraffic": "DrivingDirectionAngle + 270",
+      "righthandtraffic": "DrivingDirectionAngle + 90"
+    },
+    "panoVerificationStrategy": "Newest",
+    "locationTags": [
+      "CountryCode",
+      "SubdivisionCode",
+      "Year",
+      "Month",
+      "Surface",
+      "HighwayType",
+      "ArrowCount",
+      "IsScout",
+      "Elevation"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_manifest": "dataset_V2_image_s2_level6.csv",
+  "output_manifest": "dataset_V2_image_s2_level6_224.csv",
+  "cache_dir": "F:\\fff\\dataset_V2_224",
+  "unique_source_images": 124352,
+  "manifest_rows": 124352,
+  "status_counts": {
+    "created": 124352,
+    "cached": 0,
+    "error": 0
+  }
+}
